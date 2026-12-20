@@ -1,0 +1,75 @@
+:root{
+    --azul_oscuro: #004578;
+    --azul_info: #eef8ff;
+    --gris_info: #cddbe5;
+    --gris_oscuro: #333;
+    --rojo_fondo: #f6dbd9;
+    --rojo_letra: #86081d;
+}
+
+main{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10vw;
+    padding-right: 10vw;
+}
+
+input:focus{
+    outline: 1px solid var(--azul_oscuro);
+}
+
+.linea-div{
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+}
+
+.info-div{
+    background-color: var(--azul_info);
+    border: 1px solid var(--gris_info);
+    width: 100%;
+    margin: 20px;
+    padding: 20px;
+}
+
+label{
+    width: 20vw;
+    text-align: right;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+a{
+    text-decoration: underline;
+    color: var(--azul_oscuro);
+}
+
+fieldset{
+    border: 1px solid var(--gris_oscuro);
+    border-top: 2px solid var(--azul_oscuro);
+    width: 80vw;
+    margin-bottom: 20px;
+    font-weight: normal;
+    display: flex;
+    flex-direction: column;
+}
+
+legend{
+    font-weight: bold;
+}
+
+.txt-label{
+    font-weight: normal;
+}
+
+.caja_error-div{
+    background-color: var(--rojo_fondo);
+    border: 1px solid var(--rojo_letra);
+    padding: 20px;
+}
+
+.caja_error-div p{
+    font-weight: bold;
+    color: var(--rojo_letra);
+}
